@@ -1,0 +1,62 @@
+body{
+    background-color: rgb(184, 230, 204);
+}
+h1{
+    text-align: center;
+    color: blue;
+}
+h2{
+    text-align: center;
+    color: rgb(33, 33, 124);
+    text-decoration: underline;
+    
+}
+.container{
+    display: flex;
+    gap: 15px;
+    margin-top :30px; 
+    justify-content: space-around;
+}
+.card{
+    background-color: white;
+    width: 30%;
+    border-radius: 15%;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+.card:hover{
+    transform: translate(-5px);
+    box-shadow: 5px 5px 5px rgb(62, 64, 69) ;
+}
+.text h3{
+    color: rgb(113, 9, 14);
+    padding: 18px;
+    text-align: center;
+    font-style: normal;
+    font-size: 26px;
+    
+}
+.card img{
+    height: 250px;
+    width: 100%;
+    object-fit: cover;
+    
+}
+
+.container1 h1{
+    color: rgb(205, 21, 12);
+
+}
+.mood{
+    background-color: rgb(114, 224, 45);
+    height: 50px;
+    width: 15%;
+    padding-left: 40px;
+    margin-left: 40%;
+    border-radius: 25%;
+}
+#mood{
+    margin-top: 7%;
+    margin-left: 4%;
+    color: blue;
+}
